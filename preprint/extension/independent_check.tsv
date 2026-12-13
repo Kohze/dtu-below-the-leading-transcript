@@ -1,0 +1,9 @@
+comparison	held_out	genes	components	max_difference
+common_software	female	621	4968	1.3027773304585821e-14
+common_software	male	602	4816	6.004981126066233e-14
+fixed_matched_single	female	509	4072	9.715644087859854e-14
+fixed_matched_single	male	486	3888	2.042203212093696e-14
+matched_single	female	500	4000	1.3027773304585821e-14
+matched_single	male	489	3912	1.1902386086275196e-12
+reported	female	509	4072	1.6430433402714328e-14
+reported	male	486	3888	1.744090982747082e-14
